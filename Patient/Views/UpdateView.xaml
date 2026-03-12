@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Patient.Views.UpdateView"
+             Title="Edit Patient">
+
+    <Grid RowDefinitions="*,Auto">
+        <!-- ── Sample only. must connect. ── -->
+        <!-- ── SCROLLABLE FORM ── -->
+        <ScrollView Grid.Row="0" Padding="16,12">
+            <VerticalStackLayout Spacing="0">
+
+                <!-- Edit mode notice -->
+                <Frame BackgroundColor="LightGray" BorderColor="LightGray"
+                       CornerRadius="10" Padding="12,8"
+                       HasShadow="False" Margin="0,0,0,16">
+                    <Label Text="You are editing an existing patient record."
+                           FontSize="13" TextColor="Black" />
+                </Frame>
+
+                <!-- SECTION: Personal -->
+                <Label Text="PERSONAL INFORMATION"
+                       FontSize="11" FontAttributes="Bold"
+                       TextColor="#3B82F6" CharacterSpacing="1.5"
+                       Margin="4,0,0,8" />
+
+                <Label Text="First Name" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,0" HasShadow="False" Margin="0,0,0,10">
+                    <Entry Text="Leah" />
+                </Frame>
+
+                <Label Text="Last Name" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,0" HasShadow="False" Margin="0,0,0,10">
+                    <Entry Text="Bolasco" />
+                </Frame>
+
+                <!-- DOB + Gender — fixed to same height -->
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,0,0,10">
+                    <VerticalStackLayout Grid.Column="0">
+                        <Label Text="Date of Birth" FontSize="12" FontAttributes="Bold"
+                               TextColor="#4A6FA5" Margin="4,0,0,4" />
+                        <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                               CornerRadius="10" Padding="12,0"
+                               HeightRequest="44" HasShadow="False">
+                            <DatePicker Date="03/15/1990"
+                                        MinimumDate="01/01/1900"
+                                        VerticalOptions="Center" />
+                        </Frame>
+                    </VerticalStackLayout>
+                    <VerticalStackLayout Grid.Column="1">
+                        <Label Text="Gender" FontSize="12" FontAttributes="Bold"
+                               TextColor="#4A6FA5" Margin="4,0,0,4" />
+                        <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                               CornerRadius="10" Padding="8,0"
+                               HeightRequest="44" HasShadow="False">
+                            <Picker Title="Select" SelectedIndex="0"
+                                    VerticalOptions="Center">
+                                <Picker.Items>
+                                    <x:String>Female</x:String>
+                                    <x:String>Male</x:String>
+                                </Picker.Items>
+                            </Picker>
+                        </Frame>
+                    </VerticalStackLayout>
+                </Grid>
+
+                <!-- SECTION: Contact -->
+                <Label Text="CONTACT DETAILS"
+                       FontSize="11" FontAttributes="Bold"
+                       TextColor="#3B82F6" CharacterSpacing="1.5"
+                       Margin="4,8,0,8" />
+
+                <Label Text="Contact Number" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,0" HasShadow="False" Margin="0,0,0,10">
+                    <Entry Text="09171234567" Keyboard="Telephone" />
+                </Frame>
+
+                <Label Text="Email Address" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,0" HasShadow="False" Margin="0,0,0,10">
+                    <Entry Text="leahmarie@gmail.com" Keyboard="Email" />
+                </Frame>
+
+                <Label Text="Home Address" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,8" HasShadow="False" Margin="0,0,0,10">
+                    <Editor Text="Cebu City" HeightRequest="70" />
+                </Frame>
+
+                <!-- SECTION: Medical -->
+                <Label Text="MEDICAL &amp; DENTAL"
+                       FontSize="11" FontAttributes="Bold"
+                       TextColor="#3B82F6" CharacterSpacing="1.5"
+                       Margin="4,8,0,8" />
+
+                <Label Text="Medical History / Allergies" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,8" HasShadow="False" Margin="0,0,0,10">
+                    <Editor Text="No known allergies" HeightRequest="70" />
+                </Frame>
+
+                <Label Text="Last Dental Procedure" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,0" HasShadow="False" Margin="0,0,0,10">
+                    <Entry Text="Tooth Cleaning" />
+                </Frame>
+
+                <Label Text="Next Appointment" FontSize="12" FontAttributes="Bold"
+                       TextColor="#4A6FA5" Margin="4,0,0,4" />
+                <Frame BackgroundColor="White" BorderColor="#D1E4F7"
+                       CornerRadius="10" Padding="12,0"
+                       HeightRequest="44" HasShadow="False" Margin="0,0,0,16">
+                    <DatePicker Date="04/12/2026" VerticalOptions="Center" />
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- ── BOTTOM BUTTONS ── -->
+        <Grid Grid.Row="1"
+              BackgroundColor="White"
+              Padding="16,12,16,28"
+              ColumnDefinitions="*,*"
+              ColumnSpacing="12">
+            <Button Grid.Column="0"
+                    Text="Cancel"
+                    BackgroundColor="White"
+                    TextColor="#3B82F6"
+                    BorderColor="#93C5FD"
+                    BorderWidth="1.5"
+                    CornerRadius="10"
+                    HeightRequest="48"
+                    FontSize="14"
+                    Clicked="OnCancelClicked" />
+            <Button Grid.Column="1"
+                    Text="Save Changes"
+                    BackgroundColor="#3B82F6"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="48"
+                    FontSize="14"
+                    FontAttributes="Bold"
+                    Clicked="OnSaveClicked" />
+        </Grid>
+
+    </Grid>
+</ContentPage>

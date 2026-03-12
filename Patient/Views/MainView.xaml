@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Patient.Views.MainView"
+             Title="Patient Records"
+             NavigationPage.HasNavigationBar="True">
+
+    <Grid>
+        <!-- ── SCROLLABLE CONTENT ── -->
+        <ScrollView Padding="16,12">
+            <VerticalStackLayout Spacing="12">
+
+                <!-- Search Bar -->
+                <Frame BackgroundColor="White"
+                       BorderColor="#D1E4F7"
+                       CornerRadius="12"
+                       Padding="12,0"
+                       HasShadow="False">
+                    <Grid ColumnDefinitions="Auto,*" HeightRequest="44">
+                        <Label Grid.Column="0"
+                               VerticalOptions="Center"
+                               Margin="0,0,8,0"
+                               TextColor="#94A3B8" />
+                        <Entry Grid.Column="1"
+                               Placeholder="Search patients..."
+                               HeightRequest="44" />
+                    </Grid>
+                </Frame>
+
+                <!-- Section label -->
+                <Label Text="ALL PATIENTS"
+                       FontSize="11"
+                       FontAttributes="Bold"
+                       TextColor="#3B82F6"
+                       CharacterSpacing="1.5"
+                       Margin="4,4,0,0" />
+
+                <!-- CARD 1 — Leah Bolasco -->
+                <Frame BackgroundColor="White"
+                       BorderColor="#D1E4F7"
+                       CornerRadius="16"
+                       Padding="14"
+                       HasShadow="True">
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardLongPressed"
+                                              CommandParameter="1|Leah Bolasco" />
+                    </Frame.GestureRecognizers>
+                    <VerticalStackLayout Spacing="0">
+
+                        <!-- Name row (avatar removed) -->
+                        <Grid ColumnDefinitions="*,Auto">
+
+                            <VerticalStackLayout Grid.Column="0" VerticalOptions="Center">
+                                <Label Text="Leah Bolasco"
+                                       FontSize="15"
+                                       FontAttributes="Bold"
+                                       TextColor="#1E3A5F" />
+                                <Label Text="Female  ·  34 yrs"
+                                       FontSize="12"
+                                       TextColor="#4A6FA5" />
+                            </VerticalStackLayout>
+                         
+                            <Frame Grid.Column="1"
+                                   BackgroundColor="#CCFBF1"
+                                   BorderColor="#CCFBF1"
+                                   CornerRadius="8"
+                                   Padding="8,4"
+                                   HasShadow="False"
+                                   VerticalOptions="Center">
+                                <!-- TODO: Replace "Apr 12" with the patient's NextAppointment
+                                value from your API/model when connected to REST.
+                                e.g. Text="{Binding NextAppointment, StringFormat='{0:MMM dd}'}" -->
+                                <Label Text="Apr 12"
+                                       FontSize="11"
+                                       FontAttributes="Bold"
+                                       TextColor="#0F766E" />
+                            </Frame>
+                        </Grid>
+
+                        <!-- Divider -->
+                        <BoxView Color="#E8F1FB" HeightRequest="1" Margin="0,10,0,10" />
+
+                        <!-- Info row -->
+                        <Grid ColumnDefinitions="*,*">
+                            <VerticalStackLayout Grid.Column="0">
+                                <Label Text="CONTACT"
+                                       FontSize="10"
+                                       TextColor="#94A3B8"
+                                       CharacterSpacing="0.8" />
+                                <Label Text="09171234567"
+                                       FontSize="13"
+                                       TextColor="#1E3A5F" />
+                            </VerticalStackLayout>
+                            <VerticalStackLayout Grid.Column="1">
+                                <Label Text="LAST PROCEDURE"
+                                       FontSize="10"
+                                       TextColor="#94A3B8"
+                                       CharacterSpacing="0.8" />
+                                <Label Text="Tooth Cleaning"
+                                       FontSize="13"
+                                       TextColor="#1E3A5F" />
+                            </VerticalStackLayout>
+                        </Grid>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- CARD 2 — Jesharelah Setenta -->
+                <Frame BackgroundColor="White"
+                       BorderColor="#D1E4F7"
+                       CornerRadius="16"
+                       Padding="14"
+                       HasShadow="True">
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCardLongPressed"
+                                              CommandParameter="2|Jesharelah Setenta" />
+                    </Frame.GestureRecognizers>
+                    <VerticalStackLayout Spacing="0">
+
+                        <!-- Name row (avatar removed) -->
+                        <Grid ColumnDefinitions="*,Auto">
+
+                            <VerticalStackLayout Grid.Column="0" VerticalOptions="Center">
+                                <Label Text="Jesharelah Setenta"
+                                       FontSize="15"
+                                       FontAttributes="Bold"
+                                       TextColor="#1E3A5F" />
+                                <Label Text="Female  ·  21 yrs"
+                                       FontSize="12"
+                                       TextColor="#4A6FA5" />
+                            </VerticalStackLayout>
+
+                            <Frame Grid.Column="1"
+                                   BackgroundColor="#FEF9C3"
+                                   BorderColor="#FEF9C3"
+                                   CornerRadius="8"
+                                   Padding="8,4"
+                                   HasShadow="False"
+                                   VerticalOptions="Center">
+                                <!--change-->
+                                <Label Text="Mar 27"
+                                       FontSize="11"
+                                       FontAttributes="Bold"
+                                       TextColor="#D97706" />
+                            </Frame>
+                        </Grid>
+
+                        <BoxView Color="#E8F1FB" HeightRequest="1" Margin="0,10,0,10" />
+
+                        <Grid ColumnDefinitions="*,*">
+                            <VerticalStackLayout Grid.Column="0">
+                                <Label Text="CONTACT" FontSize="10" TextColor="#94A3B8" CharacterSpacing="0.8" />
+                                <Label Text="09289876543" FontSize="13" TextColor="#1E3A5F" />
+                            </VerticalStackLayout>
+                            <VerticalStackLayout Grid.Column="1">
+                                <Label Text="LAST PROCEDURE" FontSize="10" TextColor="#94A3B8" CharacterSpacing="0.8" />
+                                <Label Text="Tooth Extraction" FontSize="13" TextColor="#1E3A5F" />
+                            </VerticalStackLayout>
+                        </Grid>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Bottom spacer so FAB doesn't cover last card -->
+                <BoxView HeightRequest="80" Color="Transparent" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- ── FLOATING ACTION BUTTON ── -->
+        <Frame BackgroundColor="#3B82F6"
+               BorderColor="#3B82F6"
+               CornerRadius="30"
+               Padding="0"
+               WidthRequest="56"
+               HeightRequest="56"
+               HasShadow="True"
+               HorizontalOptions="End"
+               VerticalOptions="End"
+               Margin="0,0,20,28">
+            <Frame.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnAddTapped" />
+            </Frame.GestureRecognizers>
+            <Label Text="+"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   Margin="0,0,0,2" />
+        </Frame>
+
+    </Grid>
+</ContentPage>

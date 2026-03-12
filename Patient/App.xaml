@@ -1,0 +1,59 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Patient"
+             x:Class="Patient.App">
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <!-- Pastel Blue Palette -->
+            <Color x:Key="PageBg">#F0F6FF</Color>
+            <Color x:Key="CardBg">#FFFFFF</Color>
+            <Color x:Key="Blue100">#DBEAFE</Color>
+            <Color x:Key="Blue500">#3B82F6</Color>
+            <Color x:Key="Blue600">#2563EB</Color>
+            <Color x:Key="BorderColor">#D1E4F7</Color>
+            <Color x:Key="TextDark">#1E3A5F</Color>
+            <Color x:Key="TextGray">#4A6FA5</Color>
+            <Color x:Key="TextMuted">#94A3B8</Color>
+
+            <!-- Page background -->
+            <Style TargetType="ContentPage" ApplyToDerivedTypes="True">
+                <Setter Property="BackgroundColor" Value="{StaticResource PageBg}" />
+            </Style>
+
+            <!-- Entry -->
+            <Style TargetType="Entry">
+                <Setter Property="FontSize" Value="14" />
+                <Setter Property="TextColor" Value="{StaticResource TextDark}" />
+                <Setter Property="PlaceholderColor" Value="{StaticResource TextMuted}" />
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="HeightRequest" Value="44" />
+            </Style>
+
+            <!-- Editor -->
+            <Style TargetType="Editor">
+                <Setter Property="FontSize" Value="14" />
+                <Setter Property="TextColor" Value="{StaticResource TextDark}" />
+                <Setter Property="PlaceholderColor" Value="{StaticResource TextMuted}" />
+                <Setter Property="BackgroundColor" Value="Transparent" />
+            </Style>
+
+            <!-- Picker -->
+            <Style TargetType="Picker">
+                <Setter Property="FontSize" Value="14" />
+                <Setter Property="TextColor" Value="{StaticResource TextDark}" />
+                <Setter Property="TitleColor" Value="{StaticResource TextMuted}" />
+                <Setter Property="BackgroundColor" Value="Transparent" />
+            </Style>
+
+            <!-- DatePicker -->
+            <Style TargetType="DatePicker">
+                <Setter Property="FontSize" Value="14" />
+                <Setter Property="TextColor" Value="{StaticResource TextDark}" />
+                <Setter Property="BackgroundColor" Value="Transparent" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
